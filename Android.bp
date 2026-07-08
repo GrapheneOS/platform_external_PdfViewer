@@ -4,4 +4,6 @@ android_app_import {
 
     apk: "prebuilt/app-release.apk",
     preprocessed: true,
+
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
 }
